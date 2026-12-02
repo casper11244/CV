@@ -1,1 +1,1 @@
-Coloca aquí tu fotografía profesional cuando esté lista. Nombre sugerido: saul-arzola.jpg
+La portada usa saul-arzola.webp como fotografía de perfil.
