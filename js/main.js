@@ -1,6 +1,20 @@
-const printButton = document.querySelector('#print-cv');
+(() => {
+  const menuButton = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".main-nav");
 
-if (printButton) {
-  printButton.hidden = false;
-  printButton.addEventListener('click', () => window.print());
-}
+  menuButton?.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+  });
+
+  nav?.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("open");
+      menuButton?.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  document.querySelector("#print-cv")?.addEventListener("click", () => window.print());
+  document.querySelector("#year").textContent = new Date().getFullYear();
+})();
