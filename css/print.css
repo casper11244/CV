@@ -1,0 +1,293 @@
+@page {
+  size: letter;
+  margin: 12mm 14mm;
+}
+
+body {
+  --cv-ink: #202835;
+  --cv-accent: #244c71;
+  --cv-muted: #465464;
+  --cv-line: #bdcbd7;
+  background: #fff;
+  color: var(--cv-ink);
+  font: 9.5pt/1.35 Arial, sans-serif;
+}
+
+.screen-only,
+.site-header,
+.ambient,
+.ticker,
+.hero-index,
+.hero-kicker,
+.hero-lead,
+.hero-actions,
+.hero-description,
+.eyebrow,
+.hero-meta,
+.orbit,
+.floating-tag,
+.photo-topline,
+.photo-bottomline,
+.about-statement,
+.quick-facts,
+.education-symbol,
+.timeline-marker,
+.section-index,
+.section-intro,
+.card-label,
+.project-visual,
+.project-type,
+.github-link,
+.skill-note,
+.skills-footnote,
+.creative-section,
+.language-meter,
+.language-row p,
+.contact-section,
+.site-footer {
+  display: none;
+}
+
+.cv-only {
+  display: inline;
+}
+
+.cv-summary {
+  display: block;
+}
+
+.reveal,
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.section-wrap {
+  width: 100%;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 52pt;
+  gap: 14pt;
+  align-items: center;
+  min-height: 0;
+  padding: 0 0 8pt;
+  border-bottom: 2pt solid var(--cv-accent);
+}
+
+.hero-copy,
+.hero-visual {
+  grid-row: auto;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 25pt;
+  letter-spacing: -.8pt;
+  line-height: 1.05;
+}
+
+.hero h1 br {
+  display: none;
+}
+
+.hero h1 span {
+  color: inherit;
+}
+
+.hero h2 {
+  margin: 4pt 0 0;
+  color: var(--cv-accent);
+  font-size: 11pt;
+  letter-spacing: 0;
+}
+
+.print-contact {
+  display: block;
+  margin: 5pt 0 0;
+  color: var(--cv-muted);
+  font-size: 9pt;
+}
+
+.print-contact a,
+.project-card .text-link {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.hero-visual,
+.photo-frame,
+.profile-photo {
+  display: block;
+  width: 52pt;
+  height: 52pt;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.content-section {
+  padding: 7pt 0 0;
+}
+
+.section-heading {
+  margin: 0 0 5pt;
+  border-bottom: 1px solid var(--cv-line);
+  break-after: avoid;
+}
+
+.section-heading h2 {
+  margin: 0 0 3pt;
+  color: var(--cv-accent);
+  font-size: 12pt;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.about-grid {
+  display: block;
+}
+
+.about-copy .large-copy,
+.about-copy p,
+.education-card p,
+.timeline-content p,
+.timeline-content ul,
+.project-info p,
+.language-row h3 {
+  margin: 0;
+  color: var(--cv-ink);
+  font-size: 9.5pt;
+  line-height: 1.35;
+}
+
+.about-copy .large-copy + p {
+  margin-top: 3pt;
+}
+
+.about-copy strong {
+  color: inherit;
+}
+
+.education-card,
+.timeline-item,
+.project-card,
+.skill-panel,
+.language-row {
+  break-inside: avoid;
+}
+
+.education-card {
+  grid-template-columns: 69pt minmax(0, 1fr);
+  gap: 8pt;
+  padding: 0;
+  align-items: start;
+}
+
+.education-year,
+.timeline-date,
+.language-level {
+  color: var(--cv-muted);
+  font: 8.5pt/1.4 Arial, sans-serif;
+}
+
+.education-year,
+.timeline-date {
+  padding-top: 1pt;
+}
+
+.education-card,
+.project-card,
+.skill-panel {
+  background: none;
+  border: 0;
+}
+
+.education-card h3,
+.timeline-content h3,
+.project-info h3,
+.skill-panel h3 {
+  margin: 0 0 2pt;
+  font-size: 10pt;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.education-tags {
+  grid-column: auto;
+}
+
+.education-tags,
+.tech-list,
+.skill-chips {
+  gap: 0 5pt;
+  margin: 2pt 0 0;
+}
+
+.education-tags span,
+.tech-list span,
+.skill-chips span {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--cv-muted);
+  font: 8.5pt/1.35 Arial, sans-serif;
+}
+
+.education-tags span:not(:last-child)::after,
+.tech-list span:not(:last-child)::after,
+.skill-chips span:not(:last-child)::after {
+  content: " ·";
+}
+
+.timeline {
+  margin: 0;
+  border: 0;
+}
+
+.timeline-item {
+  grid-template-columns: 69pt minmax(0, 1fr);
+  gap: 8pt;
+  padding: 0 0 5pt;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.project-grid,
+.skills-layout {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5pt 12pt;
+}
+
+.project-featured {
+  display: block;
+  grid-column: auto;
+}
+
+.project-info,
+.skill-panel {
+  padding: 0;
+}
+
+.project-card .text-link {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  color: var(--cv-accent);
+  font-size: 8.5pt;
+  border: 0;
+}
+
+.language-row {
+  display: inline-flex;
+  gap: 5pt;
+  padding: 0;
+  margin-right: 16pt;
+  border: 0;
+}

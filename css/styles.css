@@ -5,7 +5,6 @@
 @media(max-width:700px){.section-wrap{width:calc(100% - 38px)}.site-header{height:68px;padding:0 19px}.brand-name{font-size:8px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:9px}.menu-toggle span{width:23px;height:1px;background:white}.main-nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 20px 24px;background:#0b1422;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:12px}.main-nav .nav-contact{margin-top:12px;text-align:center}.hero{padding-top:70px;padding-bottom:85px;grid-template-columns:1fr;gap:25px;min-height:auto}.hero h1{font-size:clamp(62px,17vw,88px);letter-spacing:-5px}.hero-visual{height:380px;grid-row:1}.photo-frame{height:330px;width:250px}.tag-top{right:-2px;top:35px}.tag-bottom{left:0;bottom:20px}.orbit{width:320px;height:200px}.hero-copy{grid-row:2}.hero-kicker{margin-top:25px}.hero-index{bottom:25px}.hero-meta{font-size:8px;flex-wrap:wrap}.content-section{padding-top:82px}.section-heading{margin-bottom:32px}.section-heading h2{font-size:43px}.about-grid{grid-template-columns:1fr;gap:25px}.about-statement{min-height:220px}.quick-facts{gap:24px}.quick-facts span{font-size:18px}.education-card{grid-template-columns:1fr auto;padding:22px}.education-year{grid-column:span 2}.education-symbol{grid-column:2;grid-row:2}.timeline-item{grid-template-columns:1fr;gap:7px;padding-left:24px}.project-grid{grid-template-columns:1fr}.project-featured{grid-column:auto;grid-template-columns:1fr}.project-featured .project-visual{min-height:210px}.skills-layout{grid-template-columns:1fr}.creative-section{margin-top:75px;padding:75px 0}.creative-grid{grid-template-columns:1fr 1fr}.creative-card{padding:17px;min-height:255px}.language-row{grid-template-columns:1fr auto;gap:8px}.language-meter{grid-column:1/-1}.contact-inner{grid-template-columns:1fr;gap:30px;padding-top:60px;padding-bottom:60px}.contact-inner h2{font-size:52px}.site-footer{padding-top:25px;padding-bottom:25px;flex-wrap:wrap}.site-footer p{order:3;width:100%;margin:0}.ticker-track{justify-content:flex-start}.floating-tag{font-size:7px}}
 @media(max-width:390px){.creative-grid{grid-template-columns:1fr}.hero-actions{flex-direction:column;align-items:stretch}.button{justify-content:space-between}.hero-visual{transform:scale(.92);margin-inline:-15px}.quick-facts{gap:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-@media print{body{background:#fff;color:#172033}.site-header,.ambient,.ticker,.hero-visual,.hero-index,.hero-actions,.creative-section,.contact-section,.site-footer,.text-link{display:none!important}.section-wrap{width:100%;}.hero{min-height:0;padding:15px 0 25px;display:block}.hero h1{font-size:42px;letter-spacing:-2px;color:#111}.hero h1 span,.hero h2,.hero-lead{color:#1c5eaa}.hero-description,.about-copy p,.timeline-content p,.timeline-content ul,.project-info p,.skill-panel p,.creative-card p{color:#333}.content-section{padding:22px 0;break-inside:avoid}.section-heading{margin-bottom:15px}.section-heading h2{font-size:28px;color:#111}.about-grid{gap:20px}.about-statement,.education-card,.skill-panel,.project-card{background:#fff;border:1px solid #ccd5e1;color:#111}.about-statement p,.education-card h3,.timeline-content h3,.project-info h3,.skill-panel h3{color:#111}.project-visual{display:none}.project-grid{grid-template-columns:1fr 1fr}.project-featured{grid-column:span 2;display:block}.creative-grid{grid-template-columns:repeat(2,1fr)}.creative-card{background:#fff;border:1px solid #ccd5e1}.education-tags span,.tech-list span,.skill-chips span{color:#333;border-color:#ccd5e1}.timeline{border-color:#9bb4d3}.timeline-marker{background:#1c5eaa}.timeline-date,.card-label,.project-type,.section-index{color:#1c5eaa}.language-meter i.full{background:#1c5eaa}}
 
 .profile-photo::before,
 .profile-photo::after {
@@ -19,13 +18,7 @@
   object-fit: cover;
 }
 
-.print-contact {
+.print-contact,
+.cv-only {
   display: none;
-}
-
-@media print {
-  .print-contact {
-    display: block;
-    margin: 6pt 0;
-  }
 }
